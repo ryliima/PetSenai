@@ -1,4 +1,4 @@
-package com.senai.pet.PetDTO;
+package com.senai.pet.DTO.PetDTO;
 
 import com.senai.pet.entity.Pet;
 import com.senai.pet.entity.Porte;
@@ -20,11 +20,12 @@ public class PetDTO {
     @NotBlank
     private String nome;
     private int idade;
-    @NotBlank
+    @NotNull
     private Porte porte;
     @NotBlank
-    private Tipo tipo;
     private String raca;
+    @NotNull
+    private Tipo tipo;
 
 public PetDTO(Pet pet) {
         this.nome = pet.getNome();
